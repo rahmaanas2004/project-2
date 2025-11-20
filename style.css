@@ -1,0 +1,112 @@
+/* General styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Page background styling (body) */
+body {
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    min-height: 100vh;
+    
+    /* ⬅️ Background Image Setup */
+    background-image: url('desert_sunset.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+}
+
+/* Login Container (The white card) */
+.login-container {
+    width: 350px;
+    padding: 35px 30px;
+    background-color: rgba(255, 255, 255, 0.95); /* Semi-transparent white */
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); 
+}
+
+/* Social Icons styling */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px; 
+    margin-bottom: 30px;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Specific icon color gradients */
+.facebook {
+    background: linear-gradient(45deg, #3b5998, #6d84b4);
+}
+.twitter {
+    background: linear-gradient(45deg, #00aced, #55acee);
+}
+.linkedin {
+    background: linear-gradient(45deg, #007bb5, #0099cc);
+}
+
+/* Input group styling */
+.input-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    border-bottom: 1px solid #ccc; 
+    outline: none;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Hide the label */
+.input-group label {
+    display: none;
+}
+
+/* Remember Me checkbox styling */
+.remember-me {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Login button styling (with gradient) */
+.login-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    /* Red-Orange gradient */
+    background: linear-gradient(to right, #ff6b6b, #ffa500); 
+    box-shadow: 0 8px 15px rgba(255, 107, 107, 0.4);
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-button:hover {
+    background: linear-gradient(to right, #ff4757, #ff8c00);
+    box-shadow: 0 10px 20px rgba(255, 107, 107, 0.5);
+}
